@@ -1,0 +1,380 @@
+INFO:     Started server process [12956]
+INFO:     Waiting for application startup.
+INFO:apscheduler.scheduler:Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO:apscheduler.scheduler:Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO:apscheduler.scheduler:Added job "update_sms_statuses" to job store "default"
+INFO:apscheduler.scheduler:Added job "process_scheduled_sms" to job store "default"
+INFO:apscheduler.scheduler:Scheduler started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:01:50 UTC)" (scheduled at 2025-12-10 12:01:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:01:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:00 UTC)" (scheduled at 2025-12-10 12:01:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:00 UTC)" (scheduled at 2025-12-10 12:01:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:10 UTC)" (scheduled at 2025-12-10 12:02:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:15 UTC)" (scheduled at 2025-12-10 12:02:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:20 UTC)" (scheduled at 2025-12-10 12:02:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:30 UTC)" (scheduled at 2025-12-10 12:02:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:30 UTC)" (scheduled at 2025-12-10 12:02:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:30 UTC)" executed successfully
+INFO:     127.0.0.1:59812 - "GET /docs HTTP/1.1" 200 OK
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:40 UTC)" (scheduled at 2025-12-10 12:02:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:45 UTC)" (scheduled at 2025-12-10 12:02:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:02:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:50 UTC)" (scheduled at 2025-12-10 12:02:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:02:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:00 UTC)" (scheduled at 2025-12-10 12:02:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:00 UTC)" (scheduled at 2025-12-10 12:02:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:10 UTC)" (scheduled at 2025-12-10 12:03:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:15 UTC)" (scheduled at 2025-12-10 12:03:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:20 UTC)" (scheduled at 2025-12-10 12:03:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:30 UTC)" (scheduled at 2025-12-10 12:03:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:30 UTC)" (scheduled at 2025-12-10 12:03:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:40 UTC)" (scheduled at 2025-12-10 12:03:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:45 UTC)" (scheduled at 2025-12-10 12:03:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:03:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:50 UTC)" (scheduled at 2025-12-10 12:03:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:03:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:00 UTC)" (scheduled at 2025-12-10 12:03:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:00 UTC)" (scheduled at 2025-12-10 12:03:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:10 UTC)" (scheduled at 2025-12-10 12:04:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:15 UTC)" (scheduled at 2025-12-10 12:04:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:20 UTC)" (scheduled at 2025-12-10 12:04:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:30 UTC)" (scheduled at 2025-12-10 12:04:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:30 UTC)" (scheduled at 2025-12-10 12:04:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:40 UTC)" (scheduled at 2025-12-10 12:04:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:45 UTC)" (scheduled at 2025-12-10 12:04:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:04:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:50 UTC)" (scheduled at 2025-12-10 12:04:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:04:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:00 UTC)" (scheduled at 2025-12-10 12:04:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:00 UTC)" (scheduled at 2025-12-10 12:04:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:10 UTC)" (scheduled at 2025-12-10 12:05:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:15 UTC)" (scheduled at 2025-12-10 12:05:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:20 UTC)" (scheduled at 2025-12-10 12:05:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:30 UTC)" (scheduled at 2025-12-10 12:05:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:30 UTC)" (scheduled at 2025-12-10 12:05:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:40 UTC)" (scheduled at 2025-12-10 12:05:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:45 UTC)" (scheduled at 2025-12-10 12:05:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:05:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:50 UTC)" (scheduled at 2025-12-10 12:05:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:05:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:00 UTC)" (scheduled at 2025-12-10 12:05:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:00 UTC)" (scheduled at 2025-12-10 12:05:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:10 UTC)" (scheduled at 2025-12-10 12:06:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:15 UTC)" (scheduled at 2025-12-10 12:06:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:20 UTC)" (scheduled at 2025-12-10 12:06:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:30 UTC)" (scheduled at 2025-12-10 12:06:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:30 UTC)" (scheduled at 2025-12-10 12:06:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:40 UTC)" (scheduled at 2025-12-10 12:06:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:45 UTC)" (scheduled at 2025-12-10 12:06:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:06:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:50 UTC)" (scheduled at 2025-12-10 12:06:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:06:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:00 UTC)" (scheduled at 2025-12-10 12:06:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:00 UTC)" (scheduled at 2025-12-10 12:06:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:10 UTC)" (scheduled at 2025-12-10 12:07:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:15 UTC)" (scheduled at 2025-12-10 12:07:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:20 UTC)" (scheduled at 2025-12-10 12:07:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:30 UTC)" (scheduled at 2025-12-10 12:07:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:30 UTC)" (scheduled at 2025-12-10 12:07:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:40 UTC)" (scheduled at 2025-12-10 12:07:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:45 UTC)" (scheduled at 2025-12-10 12:07:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:07:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:50 UTC)" (scheduled at 2025-12-10 12:07:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:07:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:00 UTC)" (scheduled at 2025-12-10 12:07:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:00 UTC)" (scheduled at 2025-12-10 12:07:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:10 UTC)" (scheduled at 2025-12-10 12:08:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:15 UTC)" (scheduled at 2025-12-10 12:08:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:20 UTC)" (scheduled at 2025-12-10 12:08:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:30 UTC)" (scheduled at 2025-12-10 12:08:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:30 UTC)" (scheduled at 2025-12-10 12:08:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:40 UTC)" (scheduled at 2025-12-10 12:08:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:45 UTC)" (scheduled at 2025-12-10 12:08:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:08:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:50 UTC)" (scheduled at 2025-12-10 12:08:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:08:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:00 UTC)" (scheduled at 2025-12-10 12:08:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:00 UTC)" (scheduled at 2025-12-10 12:08:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:10 UTC)" (scheduled at 2025-12-10 12:09:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:15 UTC)" (scheduled at 2025-12-10 12:09:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:20 UTC)" (scheduled at 2025-12-10 12:09:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:30 UTC)" (scheduled at 2025-12-10 12:09:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:30 UTC)" (scheduled at 2025-12-10 12:09:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:40 UTC)" (scheduled at 2025-12-10 12:09:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:45 UTC)" (scheduled at 2025-12-10 12:09:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:09:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:50 UTC)" (scheduled at 2025-12-10 12:09:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:09:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:00 UTC)" (scheduled at 2025-12-10 12:09:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:00 UTC)" (scheduled at 2025-12-10 12:09:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:10 UTC)" (scheduled at 2025-12-10 12:10:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:15 UTC)" (scheduled at 2025-12-10 12:10:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:20 UTC)" (scheduled at 2025-12-10 12:10:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:30 UTC)" (scheduled at 2025-12-10 12:10:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:30 UTC)" (scheduled at 2025-12-10 12:10:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:40 UTC)" (scheduled at 2025-12-10 12:10:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:45 UTC)" (scheduled at 2025-12-10 12:10:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:10:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:50 UTC)" (scheduled at 2025-12-10 12:10:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:10:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:00 UTC)" (scheduled at 2025-12-10 12:10:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:00 UTC)" (scheduled at 2025-12-10 12:10:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:10 UTC)" (scheduled at 2025-12-10 12:11:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:15 UTC)" (scheduled at 2025-12-10 12:11:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:20 UTC)" (scheduled at 2025-12-10 12:11:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:30 UTC)" (scheduled at 2025-12-10 12:11:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:30 UTC)" (scheduled at 2025-12-10 12:11:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:40 UTC)" (scheduled at 2025-12-10 12:11:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:45 UTC)" (scheduled at 2025-12-10 12:11:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:11:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:50 UTC)" (scheduled at 2025-12-10 12:11:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:11:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:00 UTC)" (scheduled at 2025-12-10 12:11:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:00 UTC)" (scheduled at 2025-12-10 12:11:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:10 UTC)" (scheduled at 2025-12-10 12:12:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:15 UTC)" (scheduled at 2025-12-10 12:12:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:20 UTC)" (scheduled at 2025-12-10 12:12:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:30 UTC)" (scheduled at 2025-12-10 12:12:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:30 UTC)" (scheduled at 2025-12-10 12:12:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:40 UTC)" (scheduled at 2025-12-10 12:12:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:45 UTC)" (scheduled at 2025-12-10 12:12:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:12:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:50 UTC)" (scheduled at 2025-12-10 12:12:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:12:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:00 UTC)" (scheduled at 2025-12-10 12:12:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:00 UTC)" (scheduled at 2025-12-10 12:12:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:10 UTC)" (scheduled at 2025-12-10 12:13:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:15 UTC)" (scheduled at 2025-12-10 12:13:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:20 UTC)" (scheduled at 2025-12-10 12:13:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:30 UTC)" (scheduled at 2025-12-10 12:13:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:30 UTC)" (scheduled at 2025-12-10 12:13:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:40 UTC)" (scheduled at 2025-12-10 12:13:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:45 UTC)" (scheduled at 2025-12-10 12:13:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:13:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:50 UTC)" (scheduled at 2025-12-10 12:13:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:13:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:00 UTC)" (scheduled at 2025-12-10 12:13:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:00 UTC)" (scheduled at 2025-12-10 12:13:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:10 UTC)" (scheduled at 2025-12-10 12:14:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:15 UTC)" (scheduled at 2025-12-10 12:14:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:20 UTC)" (scheduled at 2025-12-10 12:14:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:30 UTC)" (scheduled at 2025-12-10 12:14:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:30 UTC)" (scheduled at 2025-12-10 12:14:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:40 UTC)" (scheduled at 2025-12-10 12:14:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:45 UTC)" (scheduled at 2025-12-10 12:14:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:14:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:50 UTC)" (scheduled at 2025-12-10 12:14:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:14:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:00 UTC)" (scheduled at 2025-12-10 12:14:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:00 UTC)" (scheduled at 2025-12-10 12:14:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:10 UTC)" (scheduled at 2025-12-10 12:15:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:15 UTC)" (scheduled at 2025-12-10 12:15:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:20 UTC)" (scheduled at 2025-12-10 12:15:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:30 UTC)" (scheduled at 2025-12-10 12:15:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:30 UTC)" (scheduled at 2025-12-10 12:15:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:40 UTC)" (scheduled at 2025-12-10 12:15:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:45 UTC)" (scheduled at 2025-12-10 12:15:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:15:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:50 UTC)" (scheduled at 2025-12-10 12:15:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:15:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:00 UTC)" (scheduled at 2025-12-10 12:15:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:00 UTC)" (scheduled at 2025-12-10 12:15:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:10 UTC)" (scheduled at 2025-12-10 12:16:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:15 UTC)" (scheduled at 2025-12-10 12:16:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:20 UTC)" (scheduled at 2025-12-10 12:16:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:30 UTC)" (scheduled at 2025-12-10 12:16:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:30 UTC)" (scheduled at 2025-12-10 12:16:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:40 UTC)" (scheduled at 2025-12-10 12:16:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:45 UTC)" (scheduled at 2025-12-10 12:16:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:16:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:50 UTC)" (scheduled at 2025-12-10 12:16:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:16:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:00 UTC)" (scheduled at 2025-12-10 12:16:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:00 UTC)" (scheduled at 2025-12-10 12:16:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:10 UTC)" (scheduled at 2025-12-10 12:17:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:15 UTC)" (scheduled at 2025-12-10 12:17:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:20 UTC)" (scheduled at 2025-12-10 12:17:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:30 UTC)" (scheduled at 2025-12-10 12:17:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:30 UTC)" (scheduled at 2025-12-10 12:17:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:40 UTC)" (scheduled at 2025-12-10 12:17:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:45 UTC)" (scheduled at 2025-12-10 12:17:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:17:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:50 UTC)" (scheduled at 2025-12-10 12:17:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:17:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:00 UTC)" (scheduled at 2025-12-10 12:17:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:00 UTC)" (scheduled at 2025-12-10 12:17:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:10 UTC)" (scheduled at 2025-12-10 12:18:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:15 UTC)" (scheduled at 2025-12-10 12:18:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:20 UTC)" (scheduled at 2025-12-10 12:18:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:30 UTC)" (scheduled at 2025-12-10 12:18:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:30 UTC)" (scheduled at 2025-12-10 12:18:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:40 UTC)" (scheduled at 2025-12-10 12:18:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:45 UTC)" (scheduled at 2025-12-10 12:18:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:18:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:50 UTC)" (scheduled at 2025-12-10 12:18:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:18:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:00 UTC)" (scheduled at 2025-12-10 12:18:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:00 UTC)" (scheduled at 2025-12-10 12:18:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:10 UTC)" (scheduled at 2025-12-10 12:19:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:15 UTC)" (scheduled at 2025-12-10 12:19:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:15 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:20 UTC)" (scheduled at 2025-12-10 12:19:10.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:20 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:30 UTC)" (scheduled at 2025-12-10 12:19:15.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:30 UTC)" (scheduled at 2025-12-10 12:19:20.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:30 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:40 UTC)" (scheduled at 2025-12-10 12:19:30.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:40 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:45 UTC)" (scheduled at 2025-12-10 12:19:30.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:19:45 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:50 UTC)" (scheduled at 2025-12-10 12:19:40.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:19:50 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:20:00 UTC)" (scheduled at 2025-12-10 12:19:45.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:20:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:20:00 UTC)" (scheduled at 2025-12-10 12:19:50.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:20:00 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:20:10 UTC)" (scheduled at 2025-12-10 12:20:00.147903+00:00)
+INFO:apscheduler.executors.default:Job "update_sms_statuses (trigger: interval[0:00:10], next run at: 2025-12-10 12:20:10 UTC)" executed successfully
+INFO:apscheduler.executors.default:Running job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:20:15 UTC)" (scheduled at 2025-12-10 12:20:00.148112+00:00)
+INFO:apscheduler.executors.default:Job "process_scheduled_sms (trigger: interval[0:00:15], next run at: 2025-12-10 12:20:15 UTC)" executed successfully
