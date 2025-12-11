@@ -1,48 +1,18 @@
 from fastapi import APIRouter, Depends, HTTPException, status
-from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
 from typing import List, Optional
 from datetime import datetime
-from .. import models, schemas, database, auth
+from .. import models, schemas, database
 from ..services.sms_service import sms_service
 
 router = APIRouter()
-
-@router.post("/token", response_model=schemas.Token)
-async def login_for_access_token(form_data: OAuth2PasswordRequestForm = Depends(), db: Session = Depends(database.get_db)):
-    user = db.query(models.User).filter(models.User.email == form_data.username).first()
-    if not user or not auth.verify_password(form_data.password, user.hashed_password):
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Incorrect email or password",
-            headers={"WWW-Authenticate": "Bearer"},
-        )
-    access_token = auth.create_access_token(data={"sub": user.email})
-    return {"access_token": access_token, "token_type": "bearer"}
-
-@router.get("/users/me", response_model=schemas.UserOut)
-async def read_users_me(current_user: models.User = Depends(auth.get_current_user)):
-    return current_user
-
-@router.post("/users/", response_model=schemas.UserOut)
-async def create_user(user: schemas.UserCreate, db: Session = Depends(database.get_db)):
-    db_user = db.query(models.User).filter(models.User.email == user.email).first()
-    if db_user:
-        raise HTTPException(status_code=400, detail="Email already registered")
-    hashed_password = auth.get_password_hash(user.password)
-    db_user = models.User(email=user.email, hashed_password=hashed_password, full_name=user.full_name)
-    db.add(db_user)
-    db.commit()
-    db.refresh(db_user)
-    return db_user
 
 # --- Headquarters ---
 
 @router.post("/headquarters/", response_model=schemas.HeadquarterOut)
 async def create_headquarter(
     hq: schemas.HeadquarterCreate,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     db_hq = models.Headquarter(name=hq.name)
     db.add(db_hq)
@@ -54,8 +24,7 @@ async def create_headquarter(
 async def read_headquarters(
     skip: int = 0,
     limit: int = 100,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     hqs = db.query(models.Headquarter).offset(skip).limit(limit).all()
     for hq in hqs:
@@ -66,8 +35,7 @@ async def read_headquarters(
 async def update_headquarter(
     hq_id: int,
     hq_update: schemas.HeadquarterUpdate,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     db_hq = db.query(models.Headquarter).filter(models.Headquarter.id == hq_id).first()
     if not db_hq:
@@ -82,15 +50,13 @@ async def update_headquarter(
 
     db.commit()
     db.refresh(db_hq)
-    # Manually populate for response model or let frontend handle
     db_hq.participant_count = len(db_hq.participants)
     return db_hq
 
 @router.delete("/headquarters/{hq_id}")
 async def delete_headquarter(
     hq_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     hq = db.query(models.Headquarter).filter(models.Headquarter.id == hq_id).first()
     if not hq:
@@ -105,8 +71,7 @@ async def delete_headquarter(
 async def create_participant(
     participant: schemas.ParticipantCreate,
     headquarter_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     db_participant = models.Participant(**participant.dict(), headquarter_id=headquarter_id)
     db.add(db_participant)
@@ -119,8 +84,7 @@ async def read_participants(
     hq_id: int,
     skip: int = 0,
     limit: int = 100,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     return db.query(models.Participant).filter(models.Participant.headquarter_id == hq_id).offset(skip).limit(limit).all()
 
@@ -128,8 +92,7 @@ async def read_participants(
 async def update_participant(
     participant_id: int,
     participant_update: schemas.ParticipantCreate,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     db_participant = db.query(models.Participant).filter(models.Participant.id == participant_id).first()
     if not db_participant:
@@ -146,8 +109,7 @@ async def update_participant(
 @router.delete("/participants/{participant_id}")
 async def delete_participant(
     participant_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     p = db.query(models.Participant).filter(models.Participant.id == participant_id).first()
     if not p:
@@ -162,8 +124,7 @@ async def delete_participant(
 async def create_template(
     template: schemas.SmsTemplateCreate,
     headquarter_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     db_template = models.SmsTemplate(**template.dict(), headquarter_id=headquarter_id)
     db.add(db_template)
@@ -174,16 +135,14 @@ async def create_template(
 @router.get("/headquarters/{hq_id}/templates", response_model=List[schemas.SmsTemplateOut])
 async def read_templates(
     hq_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     return db.query(models.SmsTemplate).filter(models.SmsTemplate.headquarter_id == hq_id).all()
 
 @router.delete("/templates/{template_id}")
 async def delete_template(
     template_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     t = db.query(models.SmsTemplate).filter(models.SmsTemplate.id == template_id).first()
     if not t:
@@ -197,8 +156,7 @@ async def delete_template(
 @router.post("/sms/send", response_model=dict)
 async def send_sms(
     request: schemas.SmsSendRequest,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     results = []
     for p_id in request.participant_ids:
@@ -260,8 +218,7 @@ async def send_sms(
 @router.post("/sms/retry/{log_id}", response_model=dict)
 async def retry_sms(
     log_id: int,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    db: Session = Depends(database.get_db)
 ):
     sms_log = db.query(models.SmsMessage).filter(models.SmsMessage.id == log_id).first()
     if not sms_log:
@@ -296,14 +253,14 @@ async def retry_sms(
 async def get_sms_logs(
     headquarter_id: Optional[int] = None,
     limit: int = 100,
-    db: Session = Depends(database.get_db),
-    current_user: models.User = Depends(auth.get_current_user)
+    skip: int = 0,
+    db: Session = Depends(database.get_db)
 ):
     query = db.query(models.SmsMessage)
     if headquarter_id:
         query = query.filter(models.SmsMessage.headquarter_id == headquarter_id)
 
-    logs = query.order_by(models.SmsMessage.created_at.desc()).limit(limit).all()
+    logs = query.order_by(models.SmsMessage.created_at.desc()).offset(skip).limit(limit).all()
 
     result = []
     for log in logs:
@@ -315,5 +272,5 @@ async def get_sms_logs(
     return result
 
 @router.get("/balance")
-async def get_balance(current_user: models.User = Depends(auth.get_current_user)):
+async def get_balance():
     return await sms_service.get_balance()

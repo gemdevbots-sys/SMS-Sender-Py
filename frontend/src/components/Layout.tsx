@@ -7,7 +7,7 @@ import clsx from 'clsx';
 import { Transition } from '@headlessui/react';
 
 export const Layout = () => {
-  const { user, logout } = useAuth();
+  const { user } = useAuth();
   const { headquarters, selectedHqId, setSelectedHqId, addHeadquarter, removeHeadquarter } = useHeadquarter();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -83,17 +83,13 @@ export const Layout = () => {
         <div className="p-4 border-t bg-gray-50">
           <div className="flex items-center space-x-3 mb-3">
              <div className="w-8 h-8 rounded-full bg-blue-200 flex items-center justify-center text-blue-700 font-bold">
-                 {user?.full_name ? user.full_name[0] : user?.email[0]}
+                 {user?.full_name ? user.full_name[0] : 'O'}
              </div>
              <div className="overflow-hidden">
-                 <p className="text-sm font-medium text-gray-900 truncate">{user?.full_name || 'Оператор'}</p>
+                 <p className="text-sm font-medium text-gray-900 truncate">{user?.full_name}</p>
                  <p className="text-xs text-gray-500 truncate">{user?.email}</p>
              </div>
           </div>
-          <button onClick={logout} className="flex items-center space-x-2 text-gray-600 hover:text-red-600 w-full px-2 py-1 text-sm">
-             <LogOut size={16} />
-             <span>Выйти</span>
-          </button>
         </div>
       </>
   );
